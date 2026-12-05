@@ -1,1 +1,1 @@
-{application,motor,[{modules,['Elixir.Cotizador']},{optional_applications,[]},{applications,[kernel,stdlib,elixir,logger]},{description,"motor"},{registered,[]},{vsn,"0.1.0"}]}.
+{application,motor,[{modules,['Elixir.Cotizador','Elixir.Cotizador.Contador','Elixir.Cotizador.Lote']},{optional_applications,[]},{applications,[kernel,stdlib,elixir,logger]},{description,"motor"},{registered,[]},{vsn,"0.1.0"}]}.

@@ -1,7 +1,7 @@
 -- consulta 1
 SELECT puente, COUNT(*), SUM(total_centavos)
 FROM embarques
-WHERE total_centavos IS NOT NULL
+WHERE motivo IS NULL
 GROUP BY puente
 ORDER BY puente;
 
